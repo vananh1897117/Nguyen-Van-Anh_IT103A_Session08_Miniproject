@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff7ed;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+
+header {
+    background-color: #fde68a;
+    color: #78350f;
+    padding: 40px;
+    font-size: 18px;
+}
+
+.menu {
+    border: none;
+    background-color: #fed7aa;
+    padding: 10px;
+    text-align: center;
+}
+
+a {
+    margin: 14px;
+    text-decoration: none;
+    color: #7c2d12;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    border: none;
+    border-radius: 8px;
+    padding: 6px;
+    background-color: #c23f0c;
+    transition: 0.3s;
+    color: white;
+} 
+
+.img {
+    position: relative;
+}
+
+.tag {
+    max-width: 480px;
+    height: auto;
+    text-align: left;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    color: #3f2a1d;
+    position: absolute;
+    bottom: 34px;
+    right: 44px;
+    background-color: rgba(248,252,255,0.8);
+}
+
+.tag-1 {
+    max-width: 420px;
+    height: auto;
+    text-align: left;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    color: #3f2a1d;
+    position: absolute;
+    bottom: 40px;
+    left: 44px;
+    background-color: rgba(248,252,255,0.8);
+}
+
+.heading-2 {
+    color: #92400e;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.box {
+    display: inline-block;
+    color: #72320e;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 10px;
+    margin-right: 16px;
+    line-height: 32px;
+    width: 280px;
+    height: 98px;
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.box:hover {
+    transform: translateY(-10px);
+    background-color: #fffbeb;
+}
+
+.list {
+    margin-top: 10px;
+    line-height: 40px;
+    color: #3f2a1d;
+    font-size: 18px;
+}
+
+.list-1 {
+    margin-top: 20px;
+    line-height: 40px;
+    color: #3f2a1d;
+    font-size: 18px;
+}
+
+.img-1 {
+    border-radius: 100%;
+    max-width: 120px;
+}
+
+.box-1 {
+    display: inline-block;
+    color: #72320e;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 10px;
+    margin-right: 16px;
+    line-height: 32px;
+    width: 280px;
+    min-height: 260px;
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.box-1:hover {
+    transform: translateY(-10px);
+    background-color: #fffbeb;
+}
+
+.p-1 {
+    color: #565c66;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #78350f;
+    color: white;
+}
